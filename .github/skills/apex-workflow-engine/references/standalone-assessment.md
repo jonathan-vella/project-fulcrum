@@ -11,7 +11,8 @@ Existing projects remain on their recorded route until explicit adoption.
 Both scenarios deliver a WAF review, architecture diagram and cost report:
 
 - `evidence_only`: scope/evidence intake without a business interview or synthetic completed Requirements.
-- `requirements_led`: capture known business objectives, critical flows, targets and constraints first.
+- `requirements_led`: capture known business objectives, critical flows, targets, constraints and
+  human-attested operational/security practices first.
 
 Sources are `iac`, `azure` or `combined`, independently of the discovery scenario.
 Static IaC is declared intent, not live verification. Missing evidence is unknown, not compliant or failed.
@@ -27,9 +28,18 @@ Use one field per independent input and retain the complete captured-answer ledg
 Do not treat default options, local IDs, task output or Autopilot responses as independent human authorization.
 
 For static sources record exact allowed files/directories. For live sources record the tenant, subscriptions
-and resource-group boundaries, plus allowed read categories: configuration/topology, utilization, operations,
+and resource-group boundaries, optional disjoint `scope.rg_attribution` (`workload_rgs`, `shared_rgs`,
+`excluded_rgs` so unrelated or orphaned resource groups are classified explicitly without widening scope),
+plus allowed read categories: configuration/topology, utilization, operations,
 cost and optionally policy. Referenced external subscriptions remain out of scope unless explicitly added.
 Do not request secrets, sign in, change credentials or broaden access automatically.
+Use `python3 tools/scripts/collect-assessment-evidence.py --project-dir agent-output/<project>` to collect
+paginated, scalar-allowlisted inventory, topology (including NSG rule summaries), configuration (including
+Storage, App Service, SQL, Key Vault, ACR, Service Bus, AKS, Container Apps, PostgreSQL, Redis, plus
+`AdvisorResources` and `SecurityResources` posture in `_meta/advisor-defender-evidence.json`), operations,
+recovery (including `RecoveryServicesResources` backup protected-item status), policy headers, and read-only
+static IaC/CI-CD practice signals (`_meta/static-iac-evidence.json` + `_meta/01-discovered-evidence.json`
+suggestions) uniformly across all approved scopes without persisting raw ARM properties, secrets or tag values.
 
 Cost settings are part of the scope: last completed calendar month, preceding-month comparison,
 month-to-date and current-month forecast when available are suggested defaults. Persist resolved dates;
@@ -63,11 +73,22 @@ apex-recall handoff example --json
 In the show response, `.session.assessment_run` is the authoritative route/checkpoint and
 `.session.assessment_readiness` is current validation, not permission.
 `.session.assessment_cost_plan` is derived from captured reporting settings, not the report being checked.
-Graph 3.2 starts persist `assessment_run.bundle_contract: "assessment-bundle-v2"` and
+Graph 3.2 and 3.3 starts persist `assessment_run.bundle_contract: "assessment-bundle-v2"` by default
+(or `"assessment-bundle-v3"` under graph 3.3 when the scope request sets `"visual_charts": true`) and
 `assessment_run.action_register`: true for Azure/combined, false for IaC unless the actual request
-contains `"action_register": true`. Do not send a guessed `bundle_contract` in the scope request.
-The reader explicitly supports graphs 3.1 and 3.2, not arbitrary future versions.
-An original run without `bundle_contract` remains `assessment-bundle-v1` even under graph 3.2;
+contains `"action_register": true`. For `assessment-bundle-v3`, `03-Architect` writes `_meta/waf-checks.json`
+(`tools/schemas/assessment-waf-checks.schema.json`), computes `_meta/waf-scores.json` deterministically via
+`node tools/scripts/assessment-waf-scores.mjs compute --checks agent-output/<project>/_meta/waf-checks.json --out agent-output/<project>/_meta/waf-scores.json`,
+and runs `python3 tools/scripts/render-assessment-charts.py --project-dir agent-output/<project>` during
+`analysis` to emit `assets/02-waf-posture.{png,svg}`, `assets/03-cost-trends.{png,svg}`, and
+`assets/03-cost-drivers.{png,svg}` (embedded inline in `02-architecture-assessment.md` and
+`03-cost-management-report.md`); do not write project-local `assets/03-cost-*.py` monkey-patch wrappers around
+the shared chart renderer. When a partner or Microsoft program requires the official portal/WARP CSV export, run
+`node tools/scripts/export-waf-review-csv.mjs --project-dir agent-output/<project> [--template <Microsoft-WAF.csv>] --out agent-output/<project>/assets/04-microsoft-waf-review-export.csv`
+to export `Selected Answer` and provenance-cited `Note` rows without fabricating `"None of the above."` for unknowns.
+Do not send a guessed `bundle_contract` in the scope request.
+The reader explicitly supports graphs 3.1, 3.2 and 3.3, not arbitrary future versions.
+An original run without `bundle_contract` remains `assessment-bundle-v1` even under graph 3.2/3.3;
 file presence, newer source or a resume never opts it in.
 
 The graph phase IDs are `scope`, optional `requirements`, `evidence`, `analysis`, `diagram`,
@@ -130,10 +151,12 @@ The graph supplies phase order and recall validates transitions; this section de
 not a second routing table. Use current `apex-recall show` and `handoff` assessment state on every resume.
 
 1. Requirements runs only for `requirements_led`. Use
-   `requirements-discovery.mjs --stage business --assessment-mode requirements_led` with the complete
-   captured-answer snapshot. Unknown targets are accepted once; no SKU, CIDR, commitment, recipient or
-   hard-budget questionnaire. There is no intermediate Requirements approval or new Requirements review cycle.
-   If an optional business input is declined, record it as Not supplied in the report and retain the actual
+   `requirements-discovery.mjs --stage business --assessment-mode requirements_led` followed by
+   `requirements-discovery.mjs --stage practices --assessment-mode requirements_led` with the complete
+   captured-answer snapshot. Unknown targets and operational/security practices are accepted once; no SKU,
+   CIDR, commitment, recipient or hard-budget questionnaire. There is no intermediate Requirements approval or
+   new Requirements review cycle.
+   If an optional business or practice input is declined, record it as Not supplied in the report and retain the actual
    question outcome outside material answers; do not invent an Unknown answer or repeat that question.
    A pending discovery suggestion is not a lifecycle gate. Missing essential read scope or authorization still blocks.
 2. Architect reads scoped evidence using
@@ -152,6 +175,11 @@ not a second routing table. Use current `apex-recall show` and `handoff` assessm
 4. Design renders the required existing-state diagram from the validated analysis and evidence.
    There is no intermediate Architecture approval or optional-design scope question in this profile.
    Use `.github/skills/apex-python-diagrams/SKILL.md`; execute only owned generated code.
+   Bound output to `assets/03-des-diagram.{py,png,svg}` (plus at most one optional
+   `assets/03-des-inventory.{py,png,svg}` companion for `>80`-resource multi-subscription scopes, keeping
+   resource-family count pills inside secondary subscription cards on the primary diagram) and verify with
+   `python3 tools/scripts/validate-assessment-diagram.py --project-dir agent-output/<project>` rather than
+   writing custom per-project checker scripts.
    Distinguish observed, declared, inferred and unverified connections; do not adopt a redesigned topology.
    Inspect both PNG and SVG, embedded icons and legibility, not merely nonzero file size.
    When no topology is evidenced, render the explicit scope boundary and "Topology not assessed"
@@ -161,7 +189,11 @@ not a second routing table. Use current `apex-recall show` and `handoff` assessm
    and separate cost-feasibility lenses when nested tasks are available. Otherwise return `REVIEW_REQUIRED`
    for the authorized interactive parent's sibling invocation; existing native task, recorder and freshness rules apply.
    Architecture review includes the diagram and evidence as supporting inputs. Cost review includes cost
-   source/coverage and actual query or verified pricing evidence.
+   source/coverage and actual query or verified pricing evidence; bound `supporting_inputs` to canonical
+   contracts, evidence and rendered outputs rather than `_meta/scratch/**` scripts.
+   When both lenses review the same frozen `input_digest`, record their `started` audit entries sequentially,
+   invoke both read-only `mode: sync` `challenger-review-subagent` tasks in parallel, then run
+   `record-review.mjs` and `completed` audit writes sequentially.
    The register source and exports belong to this same bundle. WAF review checks finding linkage,
    priorities, applicability and proposed status; cost review checks financial-kind evidence,
    signed contributions, exclusions, cross-report benefit deduplication and render consistency.
@@ -205,6 +237,13 @@ retroactively require it. Use the persisted output contract and recall readiness
 to determine conditional outputs. New contract adoption preserves prior approvals and spent reviews;
 changed reviewed inputs require current review evidence, not a fresh allowance.
 
+Git publication checks route explicit standalone runs through `assessment_run`, not numeric delivery gates.
+Schema-valid in-progress bundles before acceptance may be committed as drafts with unresolved reviews and
+spent allowances intact; publication never accepts a bundle or authorizes downstream work. Acceptance and
+terminal snapshots require the selected WAF and cost sidecars (terminal snapshots also verify recorded
+sidecar hashes), and downstream delivery history/artifacts cannot use this draft route. ESLint hooks ignore
+configured ignored paths (`--no-warn-ignored`) while still blocking warnings/errors in source files.
+
 The evidence contract is `{coverage,checks:[{category,scope,status,evidence}]}`.
 Use the authorized read-category names and exact approved scope; evidence entries point to retained
 redacted sources. Status is `observed|declared|inferred|unknown|denied|not_applicable`.
@@ -226,6 +265,12 @@ Use Not assessed where evidence is insufficient for a defensible rating; do not 
 If scoring is justified, document the rubric, assessed checks and denominator so it is reproducible.
 Never turn a pillar's low evidence confidence into a claim of confirmed control failure.
 Business-target alignment remains unknown when requirements were not supplied.
+Human-attested operational and security practices (`dr_testing_cadence`, `security_sdlc_practices`,
+`deployment_release_practices`, `incident_response_practices`, `finops_governance_practices`,
+`performance_testing_practices`) carry `declared` (human-attested, runtime-unverified) provenance: report them
+alongside observed telemetry across all five WAF pillars and link process gaps or telemetry-versus-attestation
+contradictions into findings and Action Register recommendations, without counting uncorroborated human
+self-attestation as passing observed workload controls in `0–10` pillar scores.
 
 Each workload finding records pillar, affected scope/resource, evidence, impact, priority, proposed action,
 dependencies and validation. Missing owners are unknown, not an invented assignment.
