@@ -238,8 +238,11 @@
       "lookup_timestamp": "2026-05-22T10:35:22.261Z"
     },
     "bicep::br/public:avm/res/storage/storage-account": {
-      "latest": "0.33.1",
+      "latest": "0.33.4",
       "known_versions": [
+        "0.33.4",
+        "0.33.3",
+        "0.33.2",
         "0.33.1",
         "0.33.0",
         "0.32.1",
@@ -308,7 +311,7 @@
         "0.5.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-09-21T18:57:13.678Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.872Z"
     },
     "bicep::br/public:avm/res/sql/server": {
       "latest": "0.22.1",
@@ -708,8 +711,9 @@
       "lookup_timestamp": "2026-05-17T07:34:54.420Z"
     },
     "bicep::br/public:avm/res/compute/image": {
-      "latest": "0.3.3",
+      "latest": "0.3.4",
       "known_versions": [
+        "0.3.4",
         "0.3.3",
         "0.3.2",
         "0.3.1",
@@ -721,7 +725,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:34:54.472Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.722Z"
     },
     "bicep::br/public:avm/res/consumption/budget/mg-scope": {
       "latest": "0.1.0",
@@ -729,7 +733,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:34:54.579Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.770Z"
     },
     "bicep::br/public:avm/res/container-service/managed-cluster/agent-pool": {
       "latest": "0.1.0",
@@ -737,7 +741,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:34:54.611Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.879Z"
     },
     "bicep::br/public:avm/res/data-factory/factory/managed-virtual-network": {
       "latest": "0.1.1",
@@ -1053,7 +1057,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:34:55.732Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.679Z"
     },
     "bicep::br/public:avm/res/service-bus/namespace/topic": {
       "latest": "0.1.1",
@@ -1093,7 +1097,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:34:55.862Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.775Z"
     },
     "bicep::br/public:avm/res/storage/storage-account/blob-service/container/immutability-policy": {
       "latest": "0.1.0",
@@ -1134,8 +1138,9 @@
       "lookup_timestamp": "2026-05-17T07:34:55.930Z"
     },
     "terraform::Azure/avm-res-apimanagement-service/azurerm": {
-      "latest": "0.9.0",
+      "latest": "0.10.0",
       "known_versions": [
+        "0.10.0",
         "0.9.0",
         "0.1.0",
         "0.0.8",
@@ -1148,7 +1153,7 @@
         "0.0.1"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-06-22T12:09:28.477Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.109Z"
     },
     "terraform::Azure/avm-res-compute-disk/azurerm": {
       "latest": "0.3.2",
@@ -1366,7 +1371,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:10.116Z"
+      "lookup_timestamp": "2026-12-15T01:19:22.797Z"
     },
     "bicep::br/public:avm/res/app-configuration/configuration-store/replica": {
       "latest": "0.1.0",
@@ -1406,7 +1411,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:10.607Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.373Z"
     },
     "bicep::br/public:avm/res/cdn/profile": {
       "latest": "0.19.3",
@@ -1502,8 +1507,12 @@
       "lookup_timestamp": "2026-05-17T07:41:11.027Z"
     },
     "bicep::br/public:avm/res/db-for-postgre-sql/flexible-server": {
-      "latest": "0.15.4",
+      "latest": "0.16.2",
       "known_versions": [
+        "0.16.2",
+        "0.16.1",
+        "0.16.0",
+        "0.15.5",
         "0.15.4",
         "0.15.3",
         "0.15.2",
@@ -1543,7 +1552,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:11.118Z"
+      "lookup_timestamp": "2026-12-15T01:19:24.026Z"
     },
     "bicep::br/public:avm/res/dev-center/devcenter/environment-type": {
       "latest": "0.1.0",
@@ -1678,7 +1687,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:11.709Z"
+      "lookup_timestamp": "2026-12-15T01:19:24.723Z"
     },
     "bicep::br/public:avm/res/logic/integration-account/assembly": {
       "latest": "0.1.0",
@@ -1689,8 +1698,12 @@
       "lookup_timestamp": "2026-05-17T07:41:11.754Z"
     },
     "bicep::br/public:avm/res/machine-learning-services/workspace": {
-      "latest": "0.13.2",
+      "latest": "0.15.0",
       "known_versions": [
+        "0.15.0",
+        "0.14.2",
+        "0.14.1",
+        "0.14.0",
         "0.13.2",
         "0.13.1",
         "0.13.0",
@@ -1715,7 +1728,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:11.799Z"
+      "lookup_timestamp": "2026-12-15T01:19:24.955Z"
     },
     "bicep::br/public:avm/res/managed-identity/user-assigned-identity/federated-identity-credential": {
       "latest": "0.1.0",
@@ -1748,11 +1761,12 @@
         "0.2.2",
         "0.2.1",
         "0.2.0",
+        "0.1.2",
         "0.1.1",
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-09-21T12:43:28.715Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.011Z"
     },
     "bicep::br/public:avm/res/network/dns-resolver/inbound-endpoint": {
       "latest": "0.1.0",
@@ -1820,7 +1834,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:12.208Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.385Z"
     },
     "bicep::br/public:avm/res/network/private-dns-zone/soa": {
       "latest": "0.1.0",
@@ -1874,7 +1888,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:12.436Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.479Z"
     },
     "bicep::br/public:avm/res/power-bi-dedicated/capacity": {
       "latest": "0.2.2",
@@ -1898,7 +1912,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-17T07:41:12.618Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.731Z"
     },
     "bicep::br/public:avm/res/sql/managed-instance/encryption-protector": {
       "latest": "0.1.0",
@@ -2008,12 +2022,13 @@
       "lookup_timestamp": "2026-06-01T11:40:34.163Z"
     },
     "terraform::Azure/avm-res-features-feature/azurerm": {
-      "latest": "0.1.0",
+      "latest": "0.2.0",
       "known_versions": [
+        "0.2.0",
         "0.1.0"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-05-17T07:41:12.917Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.247Z"
     },
     "terraform::Azure/avm-res-keyvault-vault/azurerm": {
       "latest": "0.10.2",
@@ -2050,8 +2065,12 @@
       "lookup_timestamp": "2026-05-17T07:41:12.923Z"
     },
     "terraform::Azure/avm-res-managedidentity-userassignedidentity/azurerm": {
-      "latest": "0.5.0",
+      "latest": "0.6.0",
       "known_versions": [
+        "0.6.0",
+        "0.5.3",
+        "0.5.2",
+        "0.5.1",
         "0.5.0",
         "0.4.0",
         "0.3.4",
@@ -2063,7 +2082,7 @@
         "0.1.0"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-05-17T07:41:13.005Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.279Z"
     },
     "terraform::Azure/avm-res-web-serverfarm/azurerm": {
       "latest": "2.0.4",
@@ -2144,7 +2163,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-20T15:41:06.164Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.323Z"
     },
     "bicep::br/public:avm/res/automation/automation-account/variable": {
       "latest": "0.1.0",
@@ -2325,7 +2344,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-05-20T15:41:07.814Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.225Z"
     },
     "bicep::br/public:avm/res/network/private-dns-zone/aaaa": {
       "latest": "0.1.0",
@@ -2527,8 +2546,9 @@
       "lookup_timestamp": "2026-05-20T15:41:09.130Z"
     },
     "terraform::Azure/avm-res-network-bastionhost/azurerm": {
-      "latest": "0.9.0",
+      "latest": "0.10.0",
       "known_versions": [
+        "0.10.0",
         "0.9.0",
         "0.8.3",
         "0.8.2",
@@ -2548,7 +2568,7 @@
         "0.1.0"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-05-20T15:41:09.317Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.293Z"
     },
     "terraform::Azure/avm-res-network-ipgroup/azurerm": {
       "latest": "0.2.0",
@@ -2627,7 +2647,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:32.221Z"
+      "lookup_timestamp": "2026-12-15T01:19:22.525Z"
     },
     "bicep::br/public:avm/res/api-management/service/policy": {
       "latest": "0.1.2",
@@ -2645,7 +2665,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-22T12:09:25.447Z"
+      "lookup_timestamp": "2026-12-15T01:19:22.971Z"
     },
     "bicep::br/public:avm/res/api-management/service/workspace/api/diagnostics": {
       "latest": "0.1.0",
@@ -2692,8 +2712,12 @@
       "lookup_timestamp": "2026-06-01T11:40:32.614Z"
     },
     "bicep::br/public:avm/res/cache/redis": {
-      "latest": "0.17.1",
+      "latest": "0.18.1",
       "known_versions": [
+        "0.18.1",
+        "0.18.0",
+        "0.17.3",
+        "0.17.2",
         "0.17.1",
         "0.17.0",
         "0.16.5",
@@ -2733,7 +2757,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:32.645Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.479Z"
     },
     "bicep::br/public:avm/res/communication/email-service/domain": {
       "latest": "0.1.0",
@@ -2768,16 +2792,18 @@
       "lookup_timestamp": "2026-06-22T12:09:26.197Z"
     },
     "bicep::br/public:avm/res/container-registry/registry/credential-set": {
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "known_versions": [
+        "0.1.1",
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:32.886Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.822Z"
     },
     "bicep::br/public:avm/res/databricks/workspace": {
-      "latest": "0.12.0",
+      "latest": "0.12.1",
       "known_versions": [
+        "0.12.1",
         "0.12.0",
         "0.11.5",
         "0.11.4",
@@ -2807,7 +2833,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:32.925Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.931Z"
     },
     "bicep::br/public:avm/res/dev-center/project": {
       "latest": "0.1.2",
@@ -2876,7 +2902,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:33.135Z"
+      "lookup_timestamp": "2026-12-15T01:19:24.387Z"
     },
     "bicep::br/public:avm/res/event-grid/namespace/topic": {
       "latest": "0.1.0",
@@ -2933,7 +2959,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:33.501Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.068Z"
     },
     "bicep::br/public:avm/res/network/dns-zone/cname": {
       "latest": "0.1.0",
@@ -3019,7 +3045,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-01T11:40:33.795Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.527Z"
     },
     "bicep::br/public:avm/res/recovery-services/vault/replication-fabric": {
       "latest": "0.1.0",
@@ -3198,8 +3224,9 @@
       "lookup_timestamp": "2026-06-22T12:09:28.663Z"
     },
     "terraform::Azure/avm-res-web-staticsite/azurerm": {
-      "latest": "0.6.2",
+      "latest": "0.7.0",
       "known_versions": [
+        "0.7.0",
         "0.6.2",
         "0.6.1",
         "0.6.0",
@@ -3214,7 +3241,7 @@
         "0.1.0"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-06-01T11:40:34.261Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.418Z"
     },
     "bicep::br/public:avm/res/api-management/service/api/policy": {
       "latest": "0.1.2",
@@ -3256,7 +3283,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-22T12:09:25.932Z"
+      "lookup_timestamp": "2026-12-15T01:19:23.620Z"
     },
     "bicep::br/public:avm/res/cdn/profile/origin-group/origin": {
       "latest": "0.1.0",
@@ -3543,8 +3570,9 @@
       "lookup_timestamp": "2026-06-22T12:09:28.363Z"
     },
     "bicep::br/public:avm/res/web/hosting-environment": {
-      "latest": "0.5.0",
+      "latest": "0.5.1",
       "known_versions": [
+        "0.5.1",
         "0.5.0",
         "0.4.1",
         "0.4.0",
@@ -3555,7 +3583,7 @@
         "0.1.0"
       ],
       "source": "mcr",
-      "lookup_timestamp": "2026-06-22T12:09:28.406Z"
+      "lookup_timestamp": "2026-12-15T01:19:25.970Z"
     },
     "bicep::br/public:avm/res/web/site/slot/basic-publishing-credentials-policy": {
       "latest": "0.1.0",
@@ -3577,13 +3605,14 @@
       "lookup_timestamp": "2026-06-22T12:09:28.482Z"
     },
     "terraform::Azure/avm-res-automation-automationaccount/azurerm": {
-      "latest": "0.2.0",
+      "latest": "0.3.0",
       "known_versions": [
+        "0.3.0",
         "0.2.0",
         "0.1.0"
       ],
       "source": "terraform-registry",
-      "lookup_timestamp": "2026-06-22T12:09:28.490Z"
+      "lookup_timestamp": "2026-12-15T01:19:26.127Z"
     },
     "terraform::Azure/avm-res-azurestackhci-virtualmachineinstance/azurerm": {
       "latest": "2.1.1",
@@ -3843,6 +3872,576 @@
       ],
       "source": "mcr",
       "lookup_timestamp": "2026-09-21T12:43:28.751Z"
+    },
+    "bicep::br/public:avm/res/api-management/service/api/diagnostics": {
+      "latest": "0.2.1",
+      "known_versions": [
+        "0.2.1",
+        "0.2.0",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:22.491Z"
+    },
+    "bicep::br/public:avm/res/api-management/service/api/operation/policy": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:22.660Z"
+    },
+    "bicep::br/public:avm/res/api-management/service/product/api": {
+      "latest": "0.1.2",
+      "known_versions": [
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:22.804Z"
+    },
+    "bicep::br/public:avm/res/api-management/service/product/policy": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:22.813Z"
+    },
+    "bicep::br/public:avm/res/api-management/service/workspace/product/api-link": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.182Z"
+    },
+    "bicep::br/public:avm/res/authorization/role-assignment/rg-scope": {
+      "latest": "0.1.1",
+      "known_versions": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.187Z"
+    },
+    "bicep::br/public:avm/res/azure-stack-hci/logical-network": {
+      "latest": "0.3.1",
+      "known_versions": [
+        "0.3.1",
+        "0.3.0",
+        "0.2.1",
+        "0.2.0",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.422Z"
+    },
+    "bicep::br/public:avm/res/azure-stack-hci/virtual-hard-disk": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.427Z"
+    },
+    "bicep::br/public:avm/res/azure-stack-hci/virtual-machine-instance": {
+      "latest": "0.3.0",
+      "known_versions": [
+        "0.3.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.432Z"
+    },
+    "bicep::br/public:avm/res/communication/email-service/domain/sender-username": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.670Z"
+    },
+    "bicep::br/public:avm/res/data-factory/factory/managed-virtual-network/managed-private-endpoint": {
+      "latest": "0.1.2",
+      "known_versions": [
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.925Z"
+    },
+    "bicep::br/public:avm/res/db-for-my-sql/flexible-server/administrator": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:23.978Z"
+    },
+    "bicep::br/public:avm/res/desktop-virtualization/scaling-plan": {
+      "latest": "0.5.0",
+      "known_versions": [
+        "0.5.0",
+        "0.4.1",
+        "0.4.0",
+        "0.3.2",
+        "0.3.1",
+        "0.3.0",
+        "0.2.0",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.190Z"
+    },
+    "bicep::br/public:avm/res/document-db/database-account/gremlin-database/graph": {
+      "latest": "0.1.1",
+      "known_versions": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.244Z"
+    },
+    "bicep::br/public:avm/res/document-db/mongo-cluster": {
+      "latest": "0.4.3",
+      "known_versions": [
+        "0.4.3",
+        "0.4.2",
+        "0.4.1",
+        "0.4.0",
+        "0.3.0",
+        "0.2.0",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.291Z"
+    },
+    "bicep::br/public:avm/res/edge/site/sub-scope": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.339Z"
+    },
+    "bicep::br/public:avm/res/event-grid/namespace/topic-space": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.554Z"
+    },
+    "bicep::br/public:avm/res/hybrid-container-service/provisioned-cluster-instance": {
+      "latest": "0.2.1",
+      "known_versions": [
+        "0.2.1",
+        "0.2.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.621Z"
+    },
+    "bicep::br/public:avm/res/insights/webtest": {
+      "latest": "0.3.2",
+      "known_versions": [
+        "0.3.2",
+        "0.3.1",
+        "0.3.0",
+        "0.2.1",
+        "0.2.0",
+        "0.1.5",
+        "0.1.4",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.672Z"
+    },
+    "bicep::br/public:avm/res/logic/integration-account/map": {
+      "latest": "0.1.1",
+      "known_versions": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.768Z"
+    },
+    "bicep::br/public:avm/res/network/application-security-group": {
+      "latest": "0.2.2",
+      "known_versions": [
+        "0.2.2",
+        "0.2.1",
+        "0.2.0",
+        "0.1.5",
+        "0.1.4",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:24.961Z"
+    },
+    "bicep::br/public:avm/res/network/dns-zone/caa": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.116Z"
+    },
+    "bicep::br/public:avm/res/network/dns-zone/ptr": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.180Z"
+    },
+    "bicep::br/public:avm/res/network/network-watcher/connection-monitor": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.234Z"
+    },
+    "bicep::br/public:avm/res/network/virtual-wan": {
+      "latest": "0.4.3",
+      "known_versions": [
+        "0.4.3",
+        "0.4.2",
+        "0.4.1",
+        "0.4.0",
+        "0.3.1",
+        "0.3.0",
+        "0.2.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.433Z"
+    },
+    "bicep::br/public:avm/res/recovery-services/vault": {
+      "latest": "0.14.0",
+      "known_versions": [
+        "0.14.0",
+        "0.13.2",
+        "0.13.1",
+        "0.13.0",
+        "0.12.0",
+        "0.11.3",
+        "0.11.2",
+        "0.11.1",
+        "0.11.0",
+        "0.10.1",
+        "0.10.0",
+        "0.9.2",
+        "0.9.1",
+        "0.9.0",
+        "0.8.1",
+        "0.8.0",
+        "0.7.1",
+        "0.7.0",
+        "0.6.1",
+        "0.6.0",
+        "0.5.1",
+        "0.5.0",
+        "0.4.0",
+        "0.3.0",
+        "0.2.3",
+        "0.2.2",
+        "0.2.1",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.589Z"
+    },
+    "bicep::br/public:avm/res/relay/namespace/hybrid-connection/authorization-rule": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.634Z"
+    },
+    "bicep::br/public:avm/res/service-networking/traffic-controller": {
+      "latest": "0.3.0",
+      "known_versions": [
+        "0.3.0",
+        "0.2.1",
+        "0.2.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.684Z"
+    },
+    "bicep::br/public:avm/res/sql/server/database/backup-short-term-retention-policy": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.827Z"
+    },
+    "bicep::br/public:avm/res/storage/storage-account/object-replication-policy/policy": {
+      "latest": "0.1.1",
+      "known_versions": [
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.922Z"
+    },
+    "bicep::br/public:avm/res/synapse/workspace/administrator": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:25.966Z"
+    },
+    "bicep::br/public:avm/res/web/site/basic-publishing-credentials-policy": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:26.024Z"
+    },
+    "bicep::br/public:avm/res/web/site/slot/extension": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:26.029Z"
+    },
+    "bicep::br/public:avm/res/web/static-site/config": {
+      "latest": "0.1.0",
+      "known_versions": [
+        "0.1.0"
+      ],
+      "source": "mcr",
+      "lookup_timestamp": "2026-12-15T01:19:26.034Z"
+    },
+    "terraform::Azure/avm-res-batch-batchaccount/azurerm": {
+      "latest": "0.3.0",
+      "known_versions": [
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.142Z"
+    },
+    "terraform::Azure/avm-res-certificateregistration-certificateorder/azurerm": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.156Z"
+    },
+    "terraform::Azure/avm-res-compute-diskencryptionset/azurerm": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.173Z"
+    },
+    "terraform::Azure/avm-res-compute-virtualmachinescaleset/azurerm": {
+      "latest": "0.11.4",
+      "known_versions": [
+        "0.11.4",
+        "0.11.3",
+        "0.11.2",
+        "0.11.1",
+        "0.11.0",
+        "0.10.1",
+        "0.10.0",
+        "0.9.0",
+        "0.8.0",
+        "0.7.1",
+        "0.7.0",
+        "0.6.0",
+        "0.5.3",
+        "0.5.2",
+        "0.5.1",
+        "0.5.0",
+        "0.4.0",
+        "0.3.0",
+        "0.2.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.192Z"
+    },
+    "terraform::Azure/avm-res-dbformysql-flexibleserver/azurerm": {
+      "latest": "0.1.9",
+      "known_versions": [
+        "0.1.9",
+        "0.1.8",
+        "0.1.7",
+        "0.1.6",
+        "0.1.5",
+        "0.1.4",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.218Z"
+    },
+    "terraform::Azure/avm-res-documentdb-mongocluster/azurerm": {
+      "latest": "0.4.0",
+      "known_versions": [
+        "0.4.0",
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.233Z"
+    },
+    "terraform::Azure/avm-res-insights-datacollectionrule/azurerm": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.261Z"
+    },
+    "terraform::Azure/avm-res-network-firewallpolicy/azurerm": {
+      "latest": "0.4.0",
+      "known_versions": [
+        "0.4.0",
+        "0.3.4",
+        "0.3.3",
+        "0.3.2",
+        "0.3.1",
+        "0.3.0",
+        "0.2.3",
+        "0.2.2",
+        "0.2.1",
+        "0.2.0",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.307Z"
+    },
+    "terraform::Azure/avm-res-network-networkinterface/azurerm": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.321Z"
+    },
+    "terraform::Azure/avm-res-network-privateendpoint/azurerm": {
+      "latest": "0.3.1",
+      "known_versions": [
+        "0.3.1",
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.335Z"
+    },
+    "terraform::Azure/avm-res-operationalinsights-workspace/azurerm": {
+      "latest": "0.7.0",
+      "known_versions": [
+        "0.7.0",
+        "0.6.0",
+        "0.5.1",
+        "0.5.0",
+        "0.4.2",
+        "0.4.1",
+        "0.4.0",
+        "0.3.5",
+        "0.3.4",
+        "0.3.3",
+        "0.3.2",
+        "0.3.1",
+        "0.3.0",
+        "0.2.2",
+        "0.2.1",
+        "0.2.0",
+        "0.1.5",
+        "0.1.4",
+        "0.1.3",
+        "0.1.2",
+        "0.1.1",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.359Z"
+    },
+    "terraform::Azure/avm-res-redhatopenshift-openshiftcluster/azurerm": {
+      "latest": "0.0.4",
+      "known_versions": [
+        "0.0.4",
+        "0.0.3",
+        "0.0.2",
+        "0.0.1"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.375Z"
+    },
+    "terraform::Azure/avm-res-servicenetworking-trafficcontroller/azurerm": {
+      "latest": "1.1.0",
+      "known_versions": [
+        "1.1.0",
+        "1.0.1",
+        "1.0.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.388Z"
+    },
+    "terraform::Azure/avm-res-synapse-workspace/azurerm": {
+      "latest": "0.2.0",
+      "known_versions": [
+        "0.2.0",
+        "0.1.0"
+      ],
+      "source": "terraform-registry",
+      "lookup_timestamp": "2026-12-15T01:19:26.404Z"
     }
   }
 }
